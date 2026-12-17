@@ -82,7 +82,7 @@ func displayRelevantTerms(query string, relevantTerms *map[string]struct{}, disp
 }
 
 func displayWhereThisWordIsInTheLine(word string, location structures.Location, lines *[]string) (string, string) {
-	padding := 20
+	padding := 48
 	line := (*lines)[location.LineNumber]
 	wordLength := utf8.RuneCountInString(word)
 	minIndex := max(location.IndexInLine-padding, 0)

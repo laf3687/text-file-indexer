@@ -15,7 +15,7 @@ func checkIfRuneIsLetter(c rune) bool {
 }
 
 func bypassCharacters(r rune) bool {
-	return (r == '\'' || r == '’')
+	return (r == '\'' || r == '’' || r == '_')
 	// return (r == '\'' || r == '.' || r == '’')
 }
 
